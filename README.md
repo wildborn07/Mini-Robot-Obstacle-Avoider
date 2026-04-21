@@ -94,4 +94,4 @@ Programmed with Arduino UNO and controlled via a motor driver shield, this proje
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the License.
